@@ -1,4 +1,4 @@
-#Intro GitHub
+# Intro GitHub
 
 ## ¿Qué son los gists?
 Ahora que conocemos bien los repositorios, podemos revisar los gists. Al igual que los repositorios, las gists son una forma simplificada de compartir fragmentos de código con otras personas.
